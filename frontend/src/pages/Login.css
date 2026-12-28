@@ -1,0 +1,33 @@
+
+.form-control {
+    width: 100%;
+    box-sizing: border-box;
+    font-size: 1rem;
+    background-color: #1e293b !important;
+    color: #ffffff !important;
+    border: 1px solid #475569;
+    border-radius: 8px;
+    padding: 12px;
+}
+
+.form-control::placeholder {
+    color: #94a3b8 !important;
+    opacity: 1;
+}
+
+.form-control:focus {
+    background-color: #1e293b !important;
+    color: #ffffff !important;
+    border-color: #8b5cf6;
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(139, 92, 246, 0.2);
+}
+
+/* Prevent browser autofill from changing input colours */
+.form-control:-webkit-autofill,
+.form-control:-webkit-autofill:hover,
+.form-control:-webkit-autofill:focus {
+    -webkit-text-fill-color: #ffffff !important;
+    -webkit-box-shadow: 0 0 0 1000px #1e293b inset !important;
+    transition: background-color 9999s ease-in-out 0s;
+}

@@ -1,0 +1,8 @@
+.nc-diff { border: 1px solid var(--nc-border); border-radius: 8px; overflow-x: auto; font-size: 0.85rem; }
+.nc-diff-head, .nc-diff-row { display: grid; grid-template-columns: 1fr 1fr; min-width: 600px; }
+.nc-diff-head { background: #10142a; padding: 0.5rem 0.8rem; color: var(--nc-muted); }
+.nc-diff-head span:first-child { border-right: 1px solid var(--nc-border); }
+.nc-diff pre { margin: 0; padding: 0.15rem 0.8rem; color: var(--nc-text); white-space: pre-wrap; }
+.nc-diff pre:first-child { border-right: 1px solid var(--nc-border); }
+.nc-diff pre.del { background: rgba(231, 76, 60, 0.18); }
+.nc-diff pre.add { background: rgba(46, 204, 113, 0.18); }

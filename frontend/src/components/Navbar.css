@@ -1,0 +1,5 @@
+.nc-nav { background: var(--nc-card); border-bottom: 1px solid var(--nc-border); padding: 0.8rem 0; }
+.nc-brand { font-weight: 700; font-size: 1.3rem; }
+.nc-brand span { color: var(--nc-primary); }
+.nc-nav a { color: var(--nc-muted); font-size: 0.95rem; }
+.nc-nav a.active, .nc-nav a:hover { color: var(--nc-accent); }

@@ -1,0 +1,21 @@
+:root {
+  --nc-bg: #0f1220;
+  --nc-card: #181c30;
+  --nc-border: #262b45;
+  --nc-primary: #6c5ce7;
+  --nc-accent: #00cec9;
+  --nc-text: #e6e8f2;
+  --nc-muted: #8a90ad;
+  --nc-ok: #2ecc71;
+  --nc-warn: #f1c40f;
+  --nc-bad: #e74c3c;
+}
+body { background: var(--nc-bg); color: var(--nc-text); }
+.nc-card { background: var(--nc-card); border: 1px solid var(--nc-border); border-radius: 12px; padding: 1.5rem; }
+.btn-nc { background: var(--nc-primary); color: #fff; border: none; }
+.btn-nc:hover { background: #5a4bd1; color: #fff; }
+.form-control { background: #10142a; border-color: var(--nc-border); color: var(--nc-text); }
+.form-control:focus { background: #10142a; color: var(--nc-text); border-color: var(--nc-primary); box-shadow: none; }
+.text-muted-nc { color: var(--nc-muted); }
+a { color: var(--nc-accent); text-decoration: none; }
+.table { --bs-table-bg: transparent; --bs-table-color: var(--nc-text); --bs-table-border-color: var(--nc-border); }
